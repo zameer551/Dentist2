@@ -1,0 +1,6 @@
+
+{
+  "name": "ZenithDental - Modern Clinic Template",
+  "description": "A high-end, AI-powered dental clinic template featuring a clean, airy UI/UX, smart appointment booking, and dynamic AI content generation for scalable dentist portfolios.",
+  "requestFramePermissions": ["camera", "geolocation"]
+}
